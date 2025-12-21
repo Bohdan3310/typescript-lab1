@@ -4,5 +4,7 @@
     "module": "commonjs",
     "outDir": "./",
     "strict": true
-  }
+  },
+  "include": ["main.ts"],
+  "exclude": []
 }
